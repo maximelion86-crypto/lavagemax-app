@@ -1,0 +1,5 @@
+{
+  "name": "LavageMax",
+  "description": "A web application to manage a car wash business, including income, expenses, profit calculation, and a history of vehicles and customers.",
+  "requestFramePermissions": []
+}
